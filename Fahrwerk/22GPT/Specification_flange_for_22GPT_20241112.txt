@@ -1,0 +1,23 @@
+This document describes the organization and use of the different directories and files:
+
+Gearhead 22GPT requires a specific flange, as per combination with following motors:
+
+2237U...CXR, 22xxU...S(R) and AM2224-10
+please add 3D - file name: 22GPT_flange_a
+
+2057...B, and 2057...BHS
+please add 3D - file name: 22GPT_flange_b
+
+2264...BP4 and 26xx...C(X)R
+please add 3D - file name: 22GPT_flange_c
+
+2342...CR,2444...B, 22xx...BX4,2214...BXT and 3216...BXT 
+please add 3D - file name: 22-GPT_flange_d
+
+2036...B
+please add 3D - file name: 22GPT_flange_e
+
+---------------------------------------------------------------------------------------------------
+(c) Copyright 2024, DR.FRITZ FAULHABER GMBH & CO.KG.
+All rights reserved.
+
