@@ -11,9 +11,9 @@ Preise nachgeschaut am 11.12.2026, ohne Versand. Das sind heutige Listenpreise u
 | [Pxyelec Pentagramm-Felgen mit Reifen, 17 mm Sechskant (4er-Set)](https://www.amazon.de/Pxyelec-Pentagramm-Felgen-Reifen-Sechskant/dp/B07GNF5PDP) | 2 Set | 24,99 € | 49,98 € | 6 Räder werden gebraucht, also zwei Sets |
 | [MakerBeam Regular Starter Kit schwarz (10 × 10 mm)](https://www.makerbeam.com/makerbeam-makerbeam-regular-starter-kit-black.html) | 1 Set | 117,95 € | 117,95 € | |
 | [Raspberry Pi 5, 8 GB](https://www.berrybase.de/en/raspberry-pi-5-8gb-ram) | 1 Stück | 189,00 € | 189,00 € |  |
-| Filament für den 3D-Druck | mehrere Rollen | – | – | |
+| Filament für den 3D-Druck | mehrere Rollen | – | ca. 50,00 € | geschätzt |
 
-**Summe: 356,93 €** (ohne Filament)
+**Summe: 406,93 €**
 
 ## Von EduArt und Herrn May
 
@@ -41,6 +41,6 @@ Die gesamte Elektronik hat uns [EduArt Robotik](https://www.eduart-robotik.com) 
 
 ## Zusammen
 
-Der RockBot wäre neu rund **1.536,31 €** wert, dazu Getriebe, Akku, Filament und Kleinteile. Selbst kaufen mussten wir davon nur Teile für etwa 357 € und das Filament.
+Der RockBot wäre neu rund **1.586,31 €** wert, dazu Getriebe, Akku und Kleinteile. Selbst kaufen mussten wir davon nur Teile für etwa 407 €.
 
 Die gedruckten Teile liegen als Solid-Edge-Dateien in [`cad/rocker-bogie/`](cad/rocker-bogie). Die Software zum Kit ist [edu_drive_ros2](https://github.com/EduArt-Robotik/edu_drive_ros2).
