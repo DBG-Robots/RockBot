@@ -26,7 +26,7 @@ Die Dateien in `cad/rocker-bogie/` bitte zusammen lassen und nicht umbenennen, s
 
 Was alles verbaut ist, steht in der [Stückliste](BOM.md). Code und Schaltplan gibt es hier nicht.
 
-Die Elektronik hat uns [EduArt Robotik](https://www.eduart-robotik.com) gesponsert.
+Die Elektronik hat uns [EduArt Robotik](https://www.eduart-robotik.com) gesponsert, die Motoren hat uns Herr May von EduArt kostenlos über eine Sammelbestellung bei Faulhaber besorgt.
 
 ## Wie es in Köln lief
 
