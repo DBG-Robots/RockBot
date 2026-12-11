@@ -1,17 +1,39 @@
 # Stückliste RockBot
 
-| Teil | Anzahl | Woher |
-|---|---|---|
-| Räder in 1:10-Rallye-Größe, orange Felgen, schwarze Reifen mit Blockprofil | 6 | gekauft |
-| Gleichstrommotor [Faulhaber 2232U SR](https://www.faulhaber.com) mit Planetengetriebe 22GPT | 6 | gekauft |
-| [MakerBeam](https://www.makerbeam.com) Starter Kit (10 × 10 mm, schwarz) für den Rahmen | 1 | gekauft |
-| Raspberry Pi 5, 8 GB | 1 | gekauft |
-| Filament für Fahrwerk, Motorhalterungen und Radadapter | | gekauft |
-| Kinematics Kit (Adapterplatine für den Pi, Motorcontroller, Power-Management) | 1 | gesponsert von EduArt |
-| Akku, Kabel, Schalter und übrige Elektronik | | gesponsert von EduArt |
+Dieselben Daten als Tabelle zum Weiterrechnen: [BOM.csv](BOM.csv)
 
-Die gedruckten Teile liegen als Solid-Edge-Dateien in [`cad/rocker-bogie/`](cad/rocker-bogie).
+Preise nachgeschaut am 11.12.2026, ohne Versand. Das sind heutige Listenpreise und nicht das, was wir damals bezahlt haben.
 
-## Danke
+## Selbst gekauft
 
-Die gesamte Elektronik wurde uns von [EduArt Robotik](https://www.eduart-robotik.com) gesponsert. Das Kit gibt es dort unter dem Namen [Kinematics Kit „Kim“](https://www.eduart-robotik.com/products/kinematicskit-kim), die Software dazu ist [edu_drive_ros2](https://github.com/EduArt-Robotik/edu_drive_ros2).
+| Teil | Anzahl | Einzelpreis | Gesamt | Hinweis |
+|---|--:|--:|--:|---|
+| [Räder 1:10 Rallye, 12 mm Sechskant (4er-Set)](https://www.amazon.de/YTrBXZ-4-teiliges-Rallye-Reifen-Felgen-Ma%C3%9Fstab/dp/B0DMDH3BPC) | 2 Set | 38,90 € | 77,80 € | Ähnliches Set, nicht das Original. 6 Räder werden gebraucht. |
+| [Gleichstrommotor Faulhaber 2232U024SR](https://www.glockenankermotor.com/en/dc-micromotors-faulhaber/2232...sr-faulhaber/) | 6 Stück | 103,23 € | 619,38 € | Staffelpreis ab 5 Stück, 86,75 € netto plus 19 % MwSt. Spannungsvariante angenommen. |
+| [Planetengetriebe Faulhaber 22GPT (3-stufig)](https://eshop.faulhaber.com/de/22GPT-401-1/22GPT-401-1) | 6 Stück | – | – | Preis nur auf Anfrage. Link zeigt die Baureihe, Übersetzung unbekannt. |
+| [MakerBeam Regular Starter Kit schwarz (10 × 10 mm)](https://www.makerbeam.com/makerbeam-makerbeam-regular-starter-kit-black.html) | 1 Set | 117,95 € | 117,95 € | Die Premium-Variante kostet 145,75 €. |
+| [Raspberry Pi 5, 8 GB](https://www.berrybase.de/en/raspberry-pi-5-8gb-ram) | 1 Stück | 189,00 € | 189,00 € |  |
+| [PLA-Filament 1,75 mm, 1 kg](https://botland.store/pla-filaments/22076-filament-prusa-pla-175mm-1kg-galaxy-black-nfc-8594173675001.html) | 1 Rolle | 27,90 € | 27,90 € | Beispielprodukt |
+
+**Summe: 1.032,03 €** (ohne Getriebe)
+
+## Gesponsert von EduArt
+
+Die gesamte Elektronik wurde uns von [EduArt Robotik](https://www.eduart-robotik.com) gesponsert.
+
+| Teil | Anzahl | Einzelpreis | Gesamt | Hinweis |
+|---|--:|--:|--:|---|
+| [Kinematics Kit: Raspberry-Pi-Adapterboard](https://eduart-robotik.com/de/products/kinematicskit-kim) | 1 Stück | 160,00 € | 160,00 € |  |
+| [Kinematics Kit: 2-Kanal-Motorcontroller, Zweierpack](https://eduart-robotik.com/de/products/kinematicskit-kim) | 1 Set | 160,00 € | 160,00 € |  |
+| [Kinematics Kit: 2-Kanal-Motorcontroller, einzeln](https://eduart-robotik.com/de/products/kinematicskit-kim) | 1 Stück | 90,00 € | 90,00 € |  |
+| [Kinematics Kit: Power-Management](https://eduart-robotik.com/de/products/kinematicskit-kim) | 1 Stück | 150,00 € | 150,00 € |  |
+| [Akku 19,2 V NiMH](https://eduart-robotik.com/de/products/kinematicskit-kim) | 1 Stück | – | – | Kein Preis angegeben |
+| [Kabel, Schalter, Not-Aus, Ladebuchse](https://github.com/EduArt-Robotik/edu_drive_ros2#what-do-i-need-to-build-my-own-eduart-robot) | – | – | – | Teileliste in der Anleitung von EduArt |
+
+**Wert: 560,00 €** (ohne Akku und Kleinteile)
+
+## Zusammen
+
+Rund **1.592,03 €**, dazu kommen Getriebe, Akku und Kleinteile.
+
+Die gedruckten Teile liegen als Solid-Edge-Dateien in [`cad/rocker-bogie/`](cad/rocker-bogie). Die Software zum Kit ist [edu_drive_ros2](https://github.com/EduArt-Robotik/edu_drive_ros2).
