@@ -8,12 +8,12 @@ Preise nachgeschaut am 11.12.2026, ohne Versand. Das sind heutige Listenpreise u
 
 | Teil | Anzahl | Einzelpreis | Gesamt | Hinweis |
 |---|--:|--:|--:|---|
-| [Räder 1:10 Rallye, 12 mm Sechskant (4er-Set)](https://www.amazon.de/YTrBXZ-4-teiliges-Rallye-Reifen-Felgen-Ma%C3%9Fstab/dp/B0DMDH3BPC) | 2 Set | 38,90 € | 77,80 € | Ähnliches Set, nicht das Original. 6 Räder werden gebraucht. |
+| [Pxyelec Pentagramm-Felgen mit Reifen, 17 mm Sechskant (4er-Set)](https://www.amazon.de/Pxyelec-Pentagramm-Felgen-Reifen-Sechskant/dp/B07GNF5PDP) | 2 Set | 24,99 € | 49,98 € | 6 Räder werden gebraucht, also zwei Sets |
 | [MakerBeam Regular Starter Kit schwarz (10 × 10 mm)](https://www.makerbeam.com/makerbeam-makerbeam-regular-starter-kit-black.html) | 1 Set | 117,95 € | 117,95 € | Die Premium-Variante kostet 145,75 €. |
 | [Raspberry Pi 5, 8 GB](https://www.berrybase.de/en/raspberry-pi-5-8gb-ram) | 1 Stück | 189,00 € | 189,00 € |  |
 | [PLA-Filament 1,75 mm, 1 kg](https://botland.store/pla-filaments/22076-filament-prusa-pla-175mm-1kg-galaxy-black-nfc-8594173675001.html) | 1 Rolle | 27,90 € | 27,90 € | Beispielprodukt |
 
-**Summe: 412,65 €**
+**Summe: 384,83 €**
 
 ## Von EduArt und Herrn May
 
@@ -41,6 +41,6 @@ Die gesamte Elektronik hat uns [EduArt Robotik](https://www.eduart-robotik.com) 
 
 ## Zusammen
 
-Der RockBot wäre neu rund **1.592,03 €** wert, dazu Getriebe, Akku und Kleinteile. Bezahlt haben wir davon etwa 413 €.
+Der RockBot wäre neu rund **1.564,21 €** wert, dazu Getriebe, Akku und Kleinteile. Bezahlt haben wir davon etwa 385 €.
 
 Die gedruckten Teile liegen als Solid-Edge-Dateien in [`cad/rocker-bogie/`](cad/rocker-bogie). Die Software zum Kit ist [edu_drive_ros2](https://github.com/EduArt-Robotik/edu_drive_ros2).
