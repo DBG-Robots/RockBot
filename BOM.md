@@ -9,7 +9,7 @@ Preise nachgeschaut am 11.12.2026, ohne Versand. Das sind heutige Listenpreise u
 | Teil | Anzahl | Einzelpreis | Gesamt | Hinweis |
 |---|--:|--:|--:|---|
 | [Pxyelec Pentagramm-Felgen mit Reifen, 17 mm Sechskant (4er-Set)](https://www.amazon.de/Pxyelec-Pentagramm-Felgen-Reifen-Sechskant/dp/B07GNF5PDP) | 2 Set | 24,99 € | 49,98 € | 6 Räder werden gebraucht, also zwei Sets |
-| [MakerBeam Regular Starter Kit schwarz (10 × 10 mm)](https://www.makerbeam.com/makerbeam-makerbeam-regular-starter-kit-black.html) | 1 Set | 117,95 € | 117,95 € | Die Premium-Variante kostet 145,75 €. |
+| [MakerBeam Regular Starter Kit schwarz (10 × 10 mm)](https://www.makerbeam.com/makerbeam-makerbeam-regular-starter-kit-black.html) | 1 Set | 117,95 € | 117,95 € | |
 | [Raspberry Pi 5, 8 GB](https://www.berrybase.de/en/raspberry-pi-5-8gb-ram) | 1 Stück | 189,00 € | 189,00 € |  |
 | Filament für den 3D-Druck | mehrere Rollen | – | – | |
 
