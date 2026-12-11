@@ -41,6 +41,6 @@ Die gesamte Elektronik hat uns [EduArt Robotik](https://www.eduart-robotik.com) 
 
 ## Zusammen
 
-Der RockBot wäre neu rund **1.564,21 €** wert, dazu Getriebe, Akku und Kleinteile. Bezahlt haben wir davon etwa 385 €.
+Der RockBot wäre neu rund **1.564,21 €** wert, dazu Getriebe, Akku und Kleinteile. Selbst kaufen mussten wir davon nur Teile für etwa 385 €.
 
 Die gedruckten Teile liegen als Solid-Edge-Dateien in [`cad/rocker-bogie/`](cad/rocker-bogie). Die Software zum Kit ist [edu_drive_ros2](https://github.com/EduArt-Robotik/edu_drive_ros2).
