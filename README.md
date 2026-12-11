@@ -13,6 +13,7 @@ Er ist außer Dienst. Der Nachfolger ist der LümmelBot.
 | `cad/rocker-bogie/` | Das Fahrwerk in Solid Edge. Zum Öffnen `Fahrwerk.asm` nehmen. |
 | `hersteller/faulhaber/` | CAD-Modelle und Datenblätter von Faulhaber zum Motor (2232U SR) und zum Getriebe (22GPT) |
 | `docs/` | Foto |
+| `BOM.md` | Stückliste |
 
 Die wichtigsten Teile:
 
@@ -23,7 +24,9 @@ Die wichtigsten Teile:
 
 Die Dateien in `cad/rocker-bogie/` bitte zusammen lassen und nicht umbenennen, sonst findet die Baugruppe ihre Teile nicht mehr.
 
-Code, Schaltplan und Stückliste gibt es hier nicht.
+Was alles verbaut ist, steht in der [Stückliste](BOM.md). Code und Schaltplan gibt es hier nicht.
+
+Die Elektronik hat uns [EduArt Robotik](https://www.eduart-robotik.com) gesponsert.
 
 ## Wie es in Köln lief
 
